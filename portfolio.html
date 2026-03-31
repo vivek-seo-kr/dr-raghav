@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr Raghav’s Dental Implant Clinics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --primary: #0f4c75;
+            --secondary: #3282b8;
+            --accent: #bbe1fa;
+            --background: #f9f7f7;
+            --text: #1b262c;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-primary { background-color: var(--primary); }
+        .text-primary { color: var(--primary); }
+        .bg-secondary { background-color: var(--secondary); }
+        .text-secondary { color: var(--secondary); }
+        .bg-accent { background-color: var(--accent); }
+        .border-primary { border-color: var(--primary); }
+        
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .faq-item.active .faq-content {
+            max-height: 500px;
+        }
+        .faq-item.active .chevron {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="text-[#0f4c75] font-serif text-xl font-bold leading-tight">
+                        Dr Raghav’s <br />
+                        <span class="text-sm font-sans font-normal text-[#3282b8]">Dental Implant Clinics</span>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-sm font-medium hover:text-[#0f4c75] transition-colors">Home</a>
+                    <a href="#services" class="text-sm font-medium hover:text-[#0f4c75] transition-colors">Services</a>
+                    <a href="#about" class="text-sm font-medium hover:text-[#0f4c75] transition-colors">About</a>
+                    <a href="#faq" class="text-sm font-medium hover:text-[#0f4c75] transition-colors">FAQ</a>
+                    <a href="#contact" class="text-sm font-medium hover:text-[#0f4c75] transition-colors">Contact</a>
+                    <a href="tel:08544701951" class="bg-[#0f4c75] text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-[#3282b8] transition-all flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        Call Now
+                    </a>
+                </nav>
+
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-600">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 py-4 px-4 space-y-4">
+            <a href="#home" class="block text-base font-medium">Home</a>
+            <a href="#services" class="block text-base font-medium">Services</a>
+            <a href="#about" class="block text-base font-medium">About</a>
+            <a href="#faq" class="block text-base font-medium">FAQ</a>
+            <a href="#contact" class="block text-base font-medium">Contact</a>
+            <a href="tel:08544701951" class="w-full bg-[#0f4c75] text-white px-5 py-3 rounded-xl text-center font-medium flex items-center justify-center gap-2">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+                Call Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-[#bbe1fa]/20 rounded-bl-[200px] hidden lg:block"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0f4c75]/10 text-[#0f4c75] text-xs font-bold uppercase tracking-wider mb-6">
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                        4.2 Rating (10 Reviews)
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-serif text-[#0f4c75] leading-[1.1] mb-6">
+                        Dr Raghav’s Dental Implant Clinics
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-10 max-w-lg leading-relaxed">
+                        The Super Speciality Clinics providing advanced dental care in Dharamshala. Your smile is our priority.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-[#0f4c75] text-white px-8 py-4 rounded-2xl font-bold flex items-center justify-center gap-2 hover:bg-[#3282b8] transition-all shadow-lg shadow-[#0f4c75]/20">
+                            Book Appointment
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#services" class="bg-white text-[#0f4c75] border-2 border-[#0f4c75]/10 px-8 py-4 rounded-2xl font-bold flex items-center justify-center hover:bg-gray-50 transition-all">
+                            Our Services
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-[4/5] rounded-[40px] overflow-hidden shadow-2xl">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwernGIN2qK2LalOoFKj4cd-ZuCumVuLfliEGI87XNHZWZSCZUQ6lqYWyq6ZiF_qv-d6gk4dVh_gu1e-hft31TO98WvN2CQMzZPISeVQbvUox20x0cEPYRoG5m0U9pFmf5QeOt5I=s1360-w1360-h1020-rw" alt="Clinic Exterior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl hidden sm:block">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                                <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-gray-900">Trusted by 500+</div>
+                                <div class="text-xs text-gray-500">Happy Patients Yearly</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-serif text-[#0f4c75] mb-6">Our Specialities</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    We provide a wide range of dental services using the latest technology and techniques to ensure the best results for our patients.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-8 rounded-3xl bg-[#f9f7f7] border border-gray-100 hover:border-[#0f4c75]/20 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-[#0f4c75] mb-6 shadow-sm group-hover:bg-[#0f4c75] group-hover:text-white transition-all">
+                        <i data-lucide="activity" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Dental Implants</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Advanced implant solutions for missing teeth with high success rates.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-[#f9f7f7] border border-gray-100 hover:border-[#0f4c75]/20 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-[#0f4c75] mb-6 shadow-sm group-hover:bg-[#0f4c75] group-hover:text-white transition-all">
+                        <i data-lucide="shield" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Orthodontics</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Straighten your smile with modern braces and clear aligners.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-[#f9f7f7] border border-gray-100 hover:border-[#0f4c75]/20 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-[#0f4c75] mb-6 shadow-sm group-hover:bg-[#0f4c75] group-hover:text-white transition-all">
+                        <i data-lucide="sparkles" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Cosmetic Dentistry</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Enhance your smile with whitening, veneers, and smile makeovers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-[#f9f7f7] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="aspect-square rounded-[60px] overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqQi_pzb7zbJaP6eCkg-NKdZ9QdvK6uP-EVUwcQIe1A8NdilEDRKs-uk4jJHgXA2A9I6WbDr5Banv9DFz3EqDEafIdWaHivBiopa12vvG04lhX30fKdb78VscOMlhXS_z29HRKK=s1360-w1360-h1020-rw" alt="Dr. Raghav" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#bbe1fa] rounded-full -z-10 blur-3xl opacity-50"></div>
+                </div>
+
+                <div>
+                    <h2 class="text-4xl font-serif text-[#0f4c75] mb-8">Meet Dr. Raghav: A Pioneer in Implantology</h2>
+                    <div class="space-y-6 text-gray-600 leading-relaxed">
+                        <p>Dr. Raghav is a highly experienced dental professional specializing in dental implants and advanced restorative procedures. Our clinic is equipped with state-of-the-art technology to provide painless and effective treatments.</p>
+                        <div class="p-8 bg-white rounded-3xl border border-gray-100 shadow-sm">
+                            <h4 class="text-[#0f4c75] font-bold mb-3 flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-[#3282b8]"></i>
+                                Our Mission
+                            </h4>
+                            <p class="italic text-sm">"To provide world-class dental care that is accessible, affordable, and focused on patient comfort."</p>
+                        </div>
+                        <ul class="grid grid-cols-2 gap-4">
+                            <li class="flex items-center gap-2 text-sm font-medium text-gray-900"><div class="w-1.5 h-1.5 bg-[#0f4c75] rounded-full"></div>Advanced Implants</li>
+                            <li class="flex items-center gap-2 text-sm font-medium text-gray-900"><div class="w-1.5 h-1.5 bg-[#0f4c75] rounded-full"></div>Painless Treatment</li>
+                            <li class="flex items-center gap-2 text-sm font-medium text-gray-900"><div class="w-1.5 h-1.5 bg-[#0f4c75] rounded-full"></div>Modern Equipment</li>
+                            <li class="flex items-center gap-2 text-sm font-medium text-gray-900"><div class="w-1.5 h-1.5 bg-[#0f4c75] rounded-full"></div>Expert Care</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif text-[#0f4c75] mb-4">Frequently Asked Questions</h2>
+                <p class="text-gray-600">Find answers to common questions about our dental treatments and clinic.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-gray-900">Are dental implants painful?</span>
+                        <i data-lucide="chevron-down" class="chevron text-gray-400 w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-50 pt-4">
+                            The procedure is typically performed under local anesthesia, so you shouldn't feel pain during the surgery. Most patients report only minor discomfort during recovery.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-gray-900">How long do dental implants last?</span>
+                        <i data-lucide="chevron-down" class="chevron text-gray-400 w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-50 pt-4">
+                            With proper care and maintenance, dental implants can last a lifetime. They are designed to be a permanent solution for missing teeth.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-gray-900">Do you offer emergency dental services?</span>
+                        <i data-lucide="chevron-down" class="chevron text-gray-400 w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-50 pt-4">
+                            Yes, we prioritize dental emergencies. Please call our clinic immediately if you have a dental emergency.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-[#f9f7f7]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-serif text-[#0f4c75] mb-6">Visit Our Clinic</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    We are conveniently located in Dharamshala. Feel free to visit us or call to schedule your appointment.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-[32px] shadow-sm border border-gray-100 flex items-start gap-6">
+                        <div class="w-14 h-14 bg-[#0f4c75]/10 rounded-2xl flex items-center justify-center text-[#0f4c75] shrink-0">
+                            <i data-lucide="map-pin" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2 text-lg">Our Location</h4>
+                            <p class="text-gray-600 leading-relaxed">
+                                Upper Dari, Bye-pass, Dari, Dharamshala,<br />
+                                Uparli Dar, Himachal Pradesh 176215
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-[32px] shadow-sm border border-gray-100 flex items-start gap-6">
+                        <div class="w-14 h-14 bg-[#0f4c75]/10 rounded-2xl flex items-center justify-center text-[#0f4c75] shrink-0">
+                            <i data-lucide="phone" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2 text-lg">Call Us</h4>
+                            <p class="text-gray-600 text-lg font-medium">085447 01951</p>
+                            <p class="text-sm text-gray-400 mt-1">Available during working hours</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-[32px] shadow-sm border border-gray-100 flex items-start gap-6">
+                        <div class="w-14 h-14 bg-[#0f4c75]/10 rounded-2xl flex items-center justify-center text-[#0f4c75] shrink-0">
+                            <i data-lucide="clock" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2 text-lg">Working Hours</h4>
+                            <p class="text-gray-600">Open · Closes 6 pm</p>
+                            <p class="text-sm text-gray-400 mt-1">Monday - Saturday</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aspect-square lg:aspect-auto lg:h-[500px] w-full rounded-[40px] overflow-hidden shadow-xl border border-gray-100">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3375.987654321!2d76.321!3d32.218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391b509767140001%3A0x67890!2sUpper%20Dari%2C%20Bye-pass%2C%20Dari%2C%20Dharamshala%2C%20Himachal%20Pradesh%20176215!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border: 0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f4c75] text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="font-serif text-2xl font-bold mb-6">
+                        Dr Raghav’s <br />
+                        <span class="text-sm font-sans font-normal text-[#bbe1fa]">Dental Implant Clinics</span>
+                    </div>
+                    <p class="text-[#bbe1fa]/60 text-sm leading-relaxed">
+                        Providing world-class dental care in the heart of Dharamshala. Specializing in advanced dental implants and super speciality treatments.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-[#bbe1fa]/60">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6">Newsletter</h4>
+                    <p class="text-sm text-[#bbe1fa]/60 mb-6">Subscribe to get the latest dental health tips and offers.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Email address" class="bg-white/10 border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-[#bbe1fa] w-full">
+                        <button class="bg-[#bbe1fa] text-[#0f4c75] px-4 py-3 rounded-xl font-bold text-sm hover:bg-white transition-all">
+                            Join
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-[#bbe1fa]/40">
+                <p>© 2026 Dr Raghav’s Dental Implant Clinics. All rights reserved.</p>
+                <p>Made with ❤️ in Dharamshala</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ accordion
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const item = toggle.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
